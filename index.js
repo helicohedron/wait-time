@@ -16,7 +16,7 @@ function highestValueCounter(obj) {
   return keysArray[index];
 }
 
-function waitTime(customers, counters) {
+export function waitTime(customers, counters) {
   if (counters === 1) {
     let totalWaitTime = customers.reduce((previous, current) => previous + current);
     return totalWaitTime;
@@ -42,3 +42,4 @@ function waitTime(customers, counters) {
   return queue[highestValueCounter(queue)];
 
 }
+
