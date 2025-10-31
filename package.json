@@ -9,6 +9,9 @@
     "type": "git",
     "url": "git+https://github.com/helicohedron/wait-time.git"
   },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  },
   "keywords": [],
   "author": "helicohedron",
   "license": "ISC",
